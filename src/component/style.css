@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f4f7fb;
+  color: #1f2937;
+}
+
+.accordion {
+  width: 600px;
+  max-width: 750px;
+  margin: 60px auto;
+}
+
+.accordion h1 {
+  text-align: center;
+  margin-bottom: 35px;
+  font-size: 38px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.accordion > div:not(:first-child) {
+  background: #ffffff;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.accordion > div:not(:first-child) > div:first-child {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 20px 24px;
+  cursor: pointer;
+
+  transition: background-color 0.25s ease;
+}
+
+.accordion > div:not(:first-child) > div:first-child:hover {
+  background-color: #f8fafc;
+}
+
+.accordion h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.accordion span {
+  font-size: 28px;
+  font-weight: 300;
+  color: #2563eb;
+
+  transition: transform 0.3s ease;
+}
+
+.accordion > div:not(:first-child) > div:last-child > div {
+  padding: 0 24px 20px;
+
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.6;
+
+  border-top: 1px solid #e5e7eb;
+  padding-top: 18px;
+}
